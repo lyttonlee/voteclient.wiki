@@ -1,0 +1,2 @@
+voteSystem API
+{}
